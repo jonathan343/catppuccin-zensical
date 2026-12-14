@@ -351,15 +351,19 @@
   color: var(--ctp-sky);
 }
 
+/* Code block buttons use Zensical's recipe in Catppuccin colors: a
+   translucent box and faint icons at rest, stronger while the pointer is over
+   the code, and Sky on the button itself. */
 [data-md-color-scheme^="catppuccin-"] .md-clipboard {
-  background-color: var(--ctp-surface0);
-  color: var(--ctp-text);
-  opacity: 1;
+  color: color-mix(in srgb, var(--ctp-text) 12%, transparent);
+}
+
+[data-md-color-scheme^="catppuccin-"] :hover > .md-clipboard {
+  color: color-mix(in srgb, var(--ctp-text) 56%, transparent);
 }
 
 [data-md-color-scheme^="catppuccin-"] .md-clipboard:focus,
 [data-md-color-scheme^="catppuccin-"] .md-clipboard:hover {
-  background-color: var(--ctp-surface1);
   color: var(--ctp-sky);
 }
 
@@ -369,22 +373,23 @@
 }
 
 [data-md-color-scheme^="catppuccin-"] .md-code__nav {
-  background-color: var(--ctp-base);
-  border: 0.05rem solid var(--ctp-surface0);
+  background-color: color-mix(in srgb, var(--md-code-bg-color) 54%, transparent);
 }
 
 [data-md-color-scheme^="catppuccin-"] :hover > .md-code__nav {
-  background-color: var(--ctp-base);
+  background-color: color-mix(in srgb, var(--md-code-bg-color) 90%, transparent);
 }
 
 [data-md-color-scheme^="catppuccin-"] .md-code__button {
-  color: var(--ctp-text);
+  color: color-mix(in srgb, var(--ctp-text) 12%, transparent);
 }
 
-[data-md-color-scheme^="catppuccin-"] :hover > .md-code__nav > .md-code__button,
-[data-md-color-scheme^="catppuccin-"] .md-code__nav:hover > .md-code__button,
-[data-md-color-scheme^="catppuccin-"] .md-code__button.focus-visible,
-[data-md-color-scheme^="catppuccin-"] .md-code__button:hover {
+[data-md-color-scheme^="catppuccin-"] :hover > .md-code__nav > .md-code__button {
+  color: color-mix(in srgb, var(--ctp-text) 56%, transparent);
+}
+
+[data-md-color-scheme^="catppuccin-"] .md-code__nav > .md-code__button.focus-visible,
+[data-md-color-scheme^="catppuccin-"] .md-code__nav > .md-code__button:hover {
   color: var(--ctp-sky);
 }
 
