@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.3.1
+
+### Bug fixes
+* Style Zensical 0.1 blog pagination, pinned-post, more-authors, and draft badges with Catppuccin colors so their text stays readable in every flavor. ([#36](https://github.com/jonathan343/catppuccin-zensical/pull/36))
+
 ## v0.3.0
 
 ### Breaking Changes
