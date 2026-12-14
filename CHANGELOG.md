@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.3.2
+
+### Enhancements
+* Quiet the code block select and copy buttons to match Zensical: a translucent box with faint icons at rest, stronger while the pointer is over the code, and Sky only on the button under the pointer. ([#39](https://github.com/jonathan343/catppuccin-zensical/pull/39))
+
 ## v0.3.1
 
 ### Bug fixes
