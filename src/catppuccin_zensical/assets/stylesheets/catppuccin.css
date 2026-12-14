@@ -526,3 +526,20 @@
 [data-md-color-scheme^="catppuccin-"] .md-typeset hr {
   border-bottom-color: var(--ctp-surface0);
 }
+
+/* Blog and author badges (Zensical 0.1+). Zensical fills these with
+   --md-default-fg-color--lightest, a faint tint upstream but a solid overlay
+   here, so give them a surface background with full-contrast text. */
+[data-md-color-scheme^="catppuccin-"] .md-pagination__current,
+[data-md-color-scheme^="catppuccin-"] .md-pin,
+[data-md-color-scheme^="catppuccin-"] .md-typeset .md-author--more {
+  background-color: var(--ctp-surface0);
+  color: var(--ctp-text);
+}
+
+/* Draft badges use fixed Material reds upstream. */
+[data-md-color-scheme^="catppuccin-"] .md-draft,
+[data-md-color-scheme^="catppuccin-"] .md-typeset .zensical-draft-marker {
+  background-color: var(--ctp-red);
+  color: var(--ctp-base);
+}
