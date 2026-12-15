@@ -157,7 +157,7 @@
   --md-default-fg-color: var(--ctp-text);
   --md-default-fg-color--light: var(--ctp-subtext1);
   --md-default-fg-color--lighter: var(--ctp-subtext0);
-  --md-default-fg-color--lightest: var(--ctp-overlay1);
+  --md-default-fg-color--lightest: var(--ctp-surface0);
   --md-default-bg-color: var(--ctp-base);
   --md-default-bg-color--light: var(--ctp-mantle);
   --md-default-bg-color--lighter: var(--ctp-surface0);
@@ -532,9 +532,8 @@
   border-bottom-color: var(--ctp-surface0);
 }
 
-/* Blog and author badges (Zensical 0.1+). Zensical fills these with
-   --md-default-fg-color--lightest, a faint tint upstream but a solid overlay
-   here, so give them a surface background with full-contrast text. */
+/* Blog and author badges (Zensical 0.1+). Zensical dims the text on these
+   badges, so give them a surface background with full-contrast text. */
 [data-md-color-scheme^="catppuccin-"] .md-pagination__current,
 [data-md-color-scheme^="catppuccin-"] .md-pin,
 [data-md-color-scheme^="catppuccin-"] .md-typeset .md-author--more {
