@@ -334,21 +334,9 @@
   color: var(--ctp-base);
 }
 
-[data-md-color-scheme^="catppuccin-"] .md-content__button,
 [data-md-color-scheme^="catppuccin-"] .md-source-file__fact,
 [data-md-color-scheme^="catppuccin-"] .md-source-file__fact .md-icon {
   color: var(--ctp-text);
-}
-
-[data-md-color-scheme^="catppuccin-"] .md-content__button {
-  background-color: var(--ctp-surface0);
-  border-radius: 0.4rem;
-}
-
-[data-md-color-scheme^="catppuccin-"] .md-content__button:focus,
-[data-md-color-scheme^="catppuccin-"] .md-content__button:hover {
-  background-color: var(--ctp-surface1);
-  color: var(--ctp-sky);
 }
 
 /* Code block buttons use Zensical's recipe in Catppuccin colors: a
