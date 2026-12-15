@@ -1,0 +1,5 @@
+{
+  "type": "bugfix",
+  "category": "theme",
+  "description": "Use Zensical's own styling for the edit and view page buttons, removing the forced box on the classic variant and the low-contrast hover. ([#42](https://github.com/jonathan343/catppuccin-zensical/pull/42))"
+}
