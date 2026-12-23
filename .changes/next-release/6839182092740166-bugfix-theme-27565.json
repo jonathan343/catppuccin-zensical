@@ -1,5 +1,0 @@
-{
-  "type": "bugfix",
-  "category": "theme",
-  "description": "Soften hairlines on code block titles, content tabs, grid cards, blog posts and tags to match Zensical, and keep hovered sidebar links readable in every flavor. ([#41](https://github.com/jonathan343/catppuccin-zensical/pull/41))"
-}
