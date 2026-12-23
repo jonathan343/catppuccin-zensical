@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.3
+
+### Bug fixes
+* Soften hairlines on code block titles, content tabs, grid cards, blog posts and tags to match Zensical, lighten Mermaid subgraph boxes so their text is readable, and keep hovered sidebar links readable in every flavor. ([#41](https://github.com/jonathan343/catppuccin-zensical/pull/41))
+* Use Zensical's own styling for the edit and view page buttons, removing the forced box on the classic variant and the low-contrast hover. ([#42](https://github.com/jonathan343/catppuccin-zensical/pull/42))
+
 ## v0.3.2
 
 ### Enhancements
